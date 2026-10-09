@@ -21,6 +21,4 @@ Built an interactive Excel dashboard using Pivot Tables, Slicers, and Charts to 
 4. Channel Strategy: Build direct website to reduce Amazon dependency
 
 ## 🛠️ Tools Used
-Excel, Pivot Tables, Slicers, Bar Charts, Pie Charts
-
-Project: Week 1 of 3-Month for Data Analyst role
+Excel, Pivot Tables, Slicers, Bar Charts, Pie Charts.
